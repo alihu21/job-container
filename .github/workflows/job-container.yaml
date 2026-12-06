@@ -1,0 +1,14 @@
+name: job container 
+
+on:
+    push:
+jobs:
+    test:
+        runs-on: ubuntu-latest
+        container:
+            image: maven:3.9-eclipse-temurin-17
+        steps:
+            - name: check maven version
+              run: mvn --version
+            - name: check java version
+              run: java --version
